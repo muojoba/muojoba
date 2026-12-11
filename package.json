@@ -1,0 +1,36 @@
+{
+  "name": "muojoba",
+  "version": "1.0.0",
+  "description": "me.muojoba.com landing",
+  "keywords": [],
+  "homepage": "https://github.com/muojoba/muojoba#readme",
+  "bugs": {
+    "url": "https://github.com/muojoba/muojoba/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muojoba/muojoba.git"
+  },
+  "author": "muojoba",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite src/pgs",
+    "build": "vite build src/pgs --outDir ../../dist",
+    "start": "vite preview src/pgs --outDir ../../dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "chess-com": "^1.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0"
+  }
+}

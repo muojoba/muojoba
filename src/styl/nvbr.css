@@ -1,0 +1,130 @@
+/* Uses the tokens from theme.tsx / hero.css: --text, --bg, --primary, --on-primary, --font.
+   The bar is always the high-contrast colour: dark in light mode, light in dark mode. */
+
+.nvbr-wrap {
+  position: sticky;
+  top: 16px;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  padding: 0 12px;
+  pointer-events: none; /* only the bar itself is clickable */
+}
+
+.nvbr {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  max-width: 100%;
+  padding: 8px;
+  border-radius: 35px;
+  background: var(--text);
+  color: var(--bg);
+  font-family: var(--font);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
+}
+
+/* ---------- logo ---------- */
+.nvbr-logo {
+  display: grid;
+  text-decoration: none;
+  place-items: center;
+  flex: none;
+  width: ;
+  height: auto;
+  border-radius: 999px;
+  color: var(--bg);
+  font-size: 0.9rem;
+}
+
+/* ---------- links ---------- */
+.nvbr-items {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nvbr-link {
+  position: relative;
+  padding: 6px 0;
+  color: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  opacity: 0.85;
+  transition: opacity 0.15s;
+}
+
+.nvbr-link:hover,
+.nvbr-link[aria-current="page"] {
+  opacity: 1;
+}
+
+/* active page gets an underline in the primary colour */
+.nvbr-link[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--primary);
+}
+
+/* ---------- email pill ---------- */
+.nvbr-cta {
+  flex: none;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.nvbr-cta:hover {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+/* ---------- a11y + responsive ---------- */
+.nvbr a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .nvbr {
+    gap: 14px;
+  }
+  .nvbr-items {
+    gap: 14px;
+  }
+  .nvbr-link {
+    font-size: 0.8rem;
+  }
+  .nvbr-cta {
+    padding: 9px 14px;
+    font-size: 0.8rem;
+  }
+}
+
+/* very narrow screens: keep logo + email, drop the links */
+@media (max-width: 480px) {
+  .nvbr-items {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
