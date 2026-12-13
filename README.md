@@ -1,24 +1,19 @@
-## Hi There!
-My name is Musti, short for Mustapha.
-I am a student of Comp.Sci at the Nile University of Nigeria, Abuja.
-My hobbies are 🟢Chess, 🔴Listening to a Podcast, 🔵Drawing(art), and 🟣Gyming.
-I look forward to landing a role in Cyber-Security. When in not studying for exams, I keep my hands busy with CTFs online.
+<div align="center">
 
-# Grades & Education
-- JAMB Scores: 
-	- 2023: 260
-	- 2024: 287
-- Current CGPA: 3.97
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Marhaban, ana muojoba"></picture>
 
-# My Workflow
-- CachyOS Linux | 4gb Ram | 1TB HDD - 256GB SSD
+<a href="https://discord.com/muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="auto" alt="discord"></picture></a>&nbsp;<a href="https://chess.com/ojochegbe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="auto" alt="chessdotcom"></picture></a>&nbsp;<a href="muojoba.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="auto" alt="public"></picture></a>&nbsp;<a href="https://t.me/muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="auto" alt="telegram"></picture></a>&nbsp;<a href="https://instagram.com/muojoba_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-5-dark.svg"><img src="assets/social-5-light.svg" width="auto" alt="instagram"></picture></a>
 
-# Projects
-- I code in Tsx, Rust, HTML & CSS and Python;
+<a href="https://github.com/muojoba/muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-muojoba-dark.svg"><img src="assets/project-muojoba-light.svg" width="49%" alt="muojoba"></picture></a>&nbsp;<a href="https://github.com/muojoba/muojoba.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-muojoba-github-io-dark.svg"><img src="assets/project-muojoba-github-io-light.svg" width="49%" alt="muojoba.github.io"></picture></a>
 
-# Catch me @:
-- [[mail.to:me@muojoba.com| E-mail me]]
-- Instagram [[https://www.instagram.com/muojoba_|@muojoba_]]
-- Github [[https://www.github.com/muojoba|@muojoba]]
-- LinkedIn [[https://www.linkedin.com/muojoba|@muojoba]]
-- My Pin Boards [[https://www.pinterest.com/muojoba|@muojoba]]
+<a href="https://github.com/muojoba/rust_file_script"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rust-file-script-dark.svg"><img src="assets/project-rust-file-script-light.svg" width="49%" alt="rust_file_script"></picture></a>&nbsp;<a href="https://github.com/muojoba/Web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-web-dark.svg"><img src="assets/project-web-light.svg" width="49%" alt="Web"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-l-dark.svg"><img src="assets/button-l-light.svg" width="25.821%" alt=""></picture><a href="https://muojoba.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="22.417%" alt="My website"></picture></a><a href="https://github.com/muojoba?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="25.939%" alt="All repositories"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-r-dark.svg"><img src="assets/button-r-light.svg" width="25.821%" alt=""></picture>
+
+<a href="https://metawka.github.io/expressive-profile/?from=muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>
