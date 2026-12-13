@@ -1,20 +1,24 @@
-## Hi There
+## Hi There!
+My name is Musti, short for Mustapha.
+I am a student of Comp.Sci at the Nile University of Nigeria, Abuja.
+My hobbies are ==🟢Chess==, ==🔴Listening to a Podcast==, ==🔵Drawing(art)==, and ==🟣Gyming==.
+I look forward to landing a role in Cyber-Security. When in not studying for exams, I keep my hands busy with CTFs online.
 
-# Past Milestones
-Jamb Score
-WAEC Scores
-CGPA
+# Grades & Education
+- JAMB Scores: 
+	- 2023: 260
+	- 2024: 287
+- Current CGPA: 3.97
 
-# Workflow
-# Certifications
-- ![]
-- 
-- 
+# My Workflow
+- CachyOS Linux | 4gb Ram | 1TB HDD - 256GB SSD
 
-## Icons
-This project uses [react-icons](https://react-icons.github.io/react-icons/) to render icons in React components. 
-## Running locally
+# Projects
+- I code in Tsx, Rust, HTML & CSS and Python;
 
-Install dependencies with `npm install`, then start the Vite development server with `npm run dev`. Run `npm run build` to create a production build, and `npm start` to preview it locally.
-
-# 
+# Catch me @:
+- [[mail.to:me@muojoba.com| E-mail me]]
+- Instagram [[https://www.instagram.com/muojoba_|@muojoba_]]
+- Github [[https://www.github.com/muojoba|@muojoba]]
+- LinkedIn [[https://www.linkedin.com/muojoba|@muojoba]]
+- My Pin Boards [[https://www.pinterest.com/muojoba|@muojoba]]
