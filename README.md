@@ -1,7 +1,7 @@
 ## Hi There!
 My name is Musti, short for Mustapha.
 I am a student of Comp.Sci at the Nile University of Nigeria, Abuja.
-My hobbies are ==🟢Chess==, ==🔴Listening to a Podcast==, ==🔵Drawing(art)==, and ==🟣Gyming==.
+My hobbies are 🟢Chess, 🔴Listening to a Podcast, 🔵Drawing(art), and 🟣Gyming.
 I look forward to landing a role in Cyber-Security. When in not studying for exams, I keep my hands busy with CTFs online.
 
 # Grades & Education
