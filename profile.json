@@ -1,27 +1,23 @@
 {
   "version": 1,
   "login": "muojoba",
-  "seed": "#3DAA6B",
-  "seedFromAvatar": false,
-  "scheme": "expressive",
+  "seed": "#683C40",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
   "motion": true,
-  "iconFill": true,
+  "iconFill": false,
   "order": [
     "hero",
     "socials",
-    "projects",
+    "about",
     "stack",
+    "projects",
+    "stats",
+    "streak",
     "wave",
-    "buttons",
-    "about",
-    "stats",
-    "streak"
+    "buttons"
   ],
-  "hidden": [
-    "about",
-    "stats",
-    "streak"
-  ],
+  "hidden": [],
   "hero": {
     "greeting": "Marhaban, ana",
     "name": "",
@@ -30,33 +26,29 @@
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "school",
-        "label": "Nile University of Nigeria"
+        "icon": "location_on",
+        "label": "+234"
       },
       {
         "icon": "code",
         "label": "TypeScript · Rust · HTML & CSS"
-      },
-      {
-        "icon": "location_on",
-        "label": "Jupytr"
       }
     ]
   },
   "about": {
-    "title": "About me",
+    "title": "Activity",
     "items": [
       {
-        "icon": "person",
-        "label": "Developer and designer"
+        "icon": "school",
+        "label": "Student at Nile University of Nigeria"
       },
       {
         "icon": "code",
-        "label": "Mostly frontend"
+        "label": "Learning Rust"
       },
       {
-        "icon": "palette",
-        "label": "Into Material Design"
+        "icon": "security",
+        "label": "Learning Cyber Security"
       }
     ]
   },
