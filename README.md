@@ -10,6 +10,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="14.119%" alt=""></picture><a href="https://discord.com/muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="16.552%" alt="discord"></picture></a><a href="https://substack.com/muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="17.900%" alt="substack"></picture></a><a href="https://chess.com/ojochegbe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="19.530%" alt="chessdotcom"></picture></a><a href="https://pinterest.com/muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="17.778%" alt="pinterest"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="14.119%" alt=""></picture>
 
+<a href="https://github.com/muojoba/muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-muojoba-dark.svg"><img src="assets/project-muojoba-light.svg" width="49%" alt="muojoba"></picture></a>
+
 <a href="https://metawka.github.io/expressive-profile/?from=muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
