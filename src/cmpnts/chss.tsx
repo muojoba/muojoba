@@ -1,80 +1,105 @@
 import { useEffect, useState } from "react";
 import "../styl/chss.css";
 
-interface ChessPlayerProfile {
-  username: string;
-  name?: string;
-  url?: string;
-}
+type TimeControl = "blitz" | "rapid" | "bullet";
+type PlayerRatings = Record<TimeControl, number | null>;
 
 interface ChessModuleProps {
   username: string;
 }
 
-async function getPlayerProfile(
+const timeControls: { key: TimeControl; label: string }[] = [
+  { key: "blitz", label: "Blitz" },
+  { key: "rapid", label: "Rapid" },
+  { key: "bullet", label: "Bullet" },
+];
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null;
+}
+
+function getRating(stats: Record<string, unknown>, key: TimeControl): number | null {
+  const category = stats[`chess_${key}`];
+  if (!isRecord(category) || !isRecord(category.last)) return null;
+
+  const rating = category.last.rating;
+  return typeof rating === "number" && Number.isFinite(rating) ? rating : null;
+}
+
+async function getPlayerRatings(
   username: string,
   signal: AbortSignal,
-): Promise<ChessPlayerProfile> {
-  const res = await fetch(`https://api.chess.com/pub/player/${username}`, {
-    signal,
-    headers: {
-      Accept: "application/json",
+): Promise<PlayerRatings> {
+  const response = await fetch(
+    `https://api.chess.com/pub/player/${encodeURIComponent(username)}/stats`,
+    {
+      signal,
+      headers: { Accept: "application/json" },
     },
-  });
-  if (!res.ok) throw new Error(`Request failed: ${res.status}`);
-
-  const data: unknown = await res.json();
-  if (!data || typeof data !== "object") {
-    throw new Error("Chess.com returned an invalid player profile.");
+  );
+  if (!response.ok) {
+    throw new Error(`Chess.com ratings request failed (${response.status}).`);
   }
-  const profileData = data as Record<string, unknown>;
-  if (typeof profileData.username !== "string") {
-    throw new Error("Chess.com returned an invalid player profile.");
+
+  const data: unknown = await response.json();
+  if (!isRecord(data)) {
+    throw new Error("Chess.com returned invalid ratings data.");
   }
 
   return {
-    username: profileData.username,
-    ...(typeof profileData.name === "string" ? { name: profileData.name } : {}),
-    ...(typeof profileData.url === "string" ? { url: profileData.url } : {}),
+    blitz: getRating(data, "blitz"),
+    rapid: getRating(data, "rapid"),
+    bullet: getRating(data, "bullet"),
   };
 }
 
 function ChessModule({ username }: ChessModuleProps) {
-  const [profile, setProfile] = useState<ChessPlayerProfile | null>(null);
+  const [ratings, setRatings] = useState<PlayerRatings | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     const controller = new AbortController();
-    setProfile(null);
+    setRatings(null);
     setError(null);
 
-    getPlayerProfile(username, controller.signal)
-      .then(setProfile)
+    getPlayerRatings(username, controller.signal)
+      .then(setRatings)
       .catch((cause: unknown) => {
         if (controller.signal.aborted) return;
-        setError(cause instanceof Error ? cause.message : "Unable to load Chess.com profile.");
+        setError(
+          cause instanceof Error
+            ? cause.message
+            : "Unable to load Chess.com ratings.",
+        );
       });
 
     return () => controller.abort();
   }, [username]);
 
   return (
-    <section className="chess-card" aria-label="Chess.com profile">
+    <section className="chess-card" aria-labelledby="chess-title">
+      <header className="chess-card-header">
+        <p className="chess-eyebrow">Chess.com</p>
+        <h2 id="chess-title">Player ratings</h2>
+        <p className="chess-username">@{username}</p>
+      </header>
+
       {error ? (
-        <p role="alert">{error}</p>
-      ) : profile ? (
-        <div>
-          <h2>{profile.name ?? profile.username}</h2>
-          {profile.url ? (
-            <a href={profile.url} target="_blank" rel="noreferrer">
-              View Chess.com profile
-            </a>
-          ) : (
-            <p>@{profile.username}</p>
-          )}
-        </div>
+        <p className="chess-message" role="alert">{error}</p>
+      ) : ratings ? (
+        <dl className="chess-ratings">
+          {timeControls.map(({ key, label }) => {
+            const rating = ratings[key];
+            return (
+              <div className="chess-rating" key={key}>
+                <dt>{label}</dt>
+                <dd>{rating === null ? "—" : rating.toLocaleString()}</dd>
+              </div>
+            );
+          })}
+        </dl>
       ) : (
-        <p role="status">Loading Chess.com profile...</p>
+        <p className="chess-message" role="status">Loading player ratings…</p>
       )}
     </section>
   );

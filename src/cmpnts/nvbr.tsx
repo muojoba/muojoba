@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import "../styl/nvbr.css";
+import "../styl/_global.css";
 
 export interface NavItem {
   label: string;

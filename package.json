@@ -15,8 +15,8 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev": "vite src/pgs",
-    "build": "vite build src/pgs --outDir ../../dist",
+    "dev": "vite --config vite.config.js src/pgs",
+    "build": "vite build --config vite.config.js src/pgs --outDir ../../dist",
     "start": "vite preview src/pgs --outDir ../../dist",
     "typecheck": "tsc --noEmit"
   },

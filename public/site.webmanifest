@@ -1,0 +1,10 @@
+{
+  "name": "Muojoba",
+  "short_name": "Muojoba",
+  "description": "A personal web folio for Muojoba, a cyber and chess enthusiast.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "theme_color": "#f7f8f3",
+  "background_color": "#f7f8f3"
+}

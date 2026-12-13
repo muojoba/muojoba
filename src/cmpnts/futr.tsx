@@ -1,6 +1,6 @@
 import { FaGithub, FaArrowUpRightFromSquare, FaInstagram, FaReddit } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
-import "../styl/futr.css";
+import "../styl/_global.css";
 
 export function Footer() {
     const year = new Date().getFullYear();
