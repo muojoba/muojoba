@@ -8,10 +8,10 @@
   "iconFill": true,
   "order": [
     "hero",
-    "socials",
+    "stack",
     "wave",
     "about",
-    "stack",
+    "socials",
     "projects",
     "stats",
     "streak",
