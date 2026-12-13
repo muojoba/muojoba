@@ -1,0 +1,188 @@
+{
+ "key": "98205646",
+ "stars": 0,
+ "contributions": 27,
+ "repos": 7,
+ "followers": 0,
+ "languages": [
+  [
+   "TypeScript",
+   173840
+  ],
+  [
+   "CSS",
+   8586
+  ],
+  [
+   "HTML",
+   1763
+  ],
+  [
+   "JavaScript",
+   846
+  ],
+  [
+   "Python",
+   15
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 5,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 4
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "muojoba",
+   "url": "https://github.com/muojoba/muojoba",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "muojoba.github.io",
+   "url": "https://github.com/muojoba/muojoba.github.io",
+   "text": "Site",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "dotfiles",
+   "url": "https://github.com/muojoba/dotfiles",
+   "text": "personal setup",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Web",
+   "url": "https://github.com/muojoba/Web",
+   "text": "NACOS-Nile Landing Page",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "nolabels-zen-launch",
+   "url": "https://github.com/muojoba/nolabels-zen-launch",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "rust_file_script",
+   "url": "https://github.com/muojoba/rust_file_script",
+   "text": "gets from Downloads folder and moves files based on file type",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Mustapha-Abba",
+   "url": "https://github.com/muojoba/Mustapha-Abba",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ]
+}
