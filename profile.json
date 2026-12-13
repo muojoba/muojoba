@@ -1,29 +1,33 @@
 {
   "version": 1,
   "login": "muojoba",
-  "seed": "#683C40",
+  "seed": "#8583CB",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
-  "iconFill": false,
+  "iconFill": true,
   "order": [
     "hero",
     "socials",
+    "wave",
     "about",
     "stack",
     "projects",
     "stats",
     "streak",
-    "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "stats",
+    "streak",
+    "buttons"
+  ],
   "hero": {
-    "greeting": "Marhaban, ana",
+    "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "I build sites and crush CTFs",
+    "subtitle": "I build websites and CRUSH! ctfs",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "pill",
     "chips": [
       {
         "icon": "location_on",
@@ -31,24 +35,32 @@
       },
       {
         "icon": "code",
-        "label": "TypeScript · Rust · HTML & CSS"
+        "label": "TypeScript · Python"
+      },
+      {
+        "icon": "star",
+        "label": "Comp. Sci."
       }
     ]
   },
   "about": {
-    "title": "Activity",
+    "title": "About me",
     "items": [
       {
-        "icon": "school",
-        "label": "Student at Nile University of Nigeria"
-      },
-      {
-        "icon": "code",
-        "label": "Learning Rust"
+        "icon": "person",
+        "label": "Student at Nile University"
       },
       {
         "icon": "security",
-        "label": "Learning Cyber Security"
+        "label": "Pivoting to Cyber"
+      },
+      {
+        "icon": "brand:chessdotcom",
+        "label": "Playing Chess or Watching Anime"
+      },
+      {
+        "icon": "favorite",
+        "label": "Trying anything new"
       }
     ]
   },
@@ -63,12 +75,12 @@
             "label": "TypeScript"
           },
           {
-            "icon": "brand:react",
-            "label": "React"
-          },
-          {
             "icon": "brand:rust",
             "label": "Rust"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
           }
         ]
       },
@@ -88,10 +100,6 @@
             "label": "Vite"
           },
           {
-            "icon": "brand:vercel",
-            "label": "Vercel"
-          },
-          {
             "icon": "brand:cloudflare",
             "label": "Cloudflare"
           }
@@ -100,13 +108,8 @@
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "muojoba",
-      "muojoba.github.io",
-      "rust_file_script",
-      "Web"
-    ],
+    "source": "pinned",
+    "repos": [],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -135,26 +138,21 @@
         "url": "https://discord.com/muojoba"
       },
       {
+        "icon": "brand:substack",
+        "url": "https://substack.com/muojoba"
+      },
+      {
         "icon": "brand:chessdotcom",
         "url": "https://chess.com/ojochegbe"
       },
       {
-        "icon": "public",
-        "url": "muojoba.com"
-      },
-      {
-        "icon": "brand:telegram",
-        "url": "https://t.me/muojoba"
-      },
-      {
-        "icon": "brand:instagram",
-        "url": "https://instagram.com/muojoba_"
+        "icon": "brand:pinterest",
+        "url": "https://pinterest.com/muojoba"
       }
     ],
     "variant": "chip",
     "fill": "brand",
-    "card": true,
-    "shape": "soft"
+    "card": true
   },
   "buttons": {
     "items": [
@@ -163,14 +161,8 @@
         "label": "My website",
         "url": "https://muojoba.com",
         "style": "tonal"
-      },
-      {
-        "icon": "book_2",
-        "label": "All repositories",
-        "url": "",
-        "style": "filled"
       }
     ],
-    "card": true
+    "card": false
   }
 }
