@@ -26,9 +26,8 @@ const defaultItems: NavItem[] = [
 export function Nvbr({
   items = defaultItems,
   active,
-  logo = <h1>muojoba &copy;</h1>,
+  logo = <h1>muojoba</h1>,
   logoHref = "/",
-  cta = { label: "me@muojoba.com", href: "mailto:me@muojoba.com" },
 }: NvbrProps) {
   return (
     <header className="nvbr-wrap">
@@ -50,10 +49,6 @@ export function Nvbr({
             </li>
           ))}
         </ul>
-
-        <a className="nvbr-cta" href={cta.href}>
-          {cta.label}
-        </a>
       </nav>
     </header>
   );

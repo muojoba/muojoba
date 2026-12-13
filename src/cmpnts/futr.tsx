@@ -1,4 +1,4 @@
-import { FaGithub, FaArrowUpRightFromSquare } from "react-icons/fa6";
+import { FaGithub, FaArrowUpRightFromSquare, FaInstagram, FaReddit } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
 import "../styl/futr.css";
 
@@ -16,6 +16,16 @@ export function Footer() {
                     <a href="https://github.com/muojoba/muojoba" target="_blank" rel="noreferrer">
                         <FaGithub aria-hidden="true" />
                         GitHub
+                        <FaArrowUpRightFromSquare className="site-footer-external" aria-hidden="true" />
+                    </a>
+                    <a href="https://www.instagram.com/muojoba_" target="_blank" rel="noreferrer">
+                        <FaInstagram aria-hidden="true" />
+                        Instagram
+                        <FaArrowUpRightFromSquare className="site-footer-external" aria-hidden="true" />
+                    </a>
+                    <a href="https://www.reddit.com/user/muojoba" target="_blank" rel="noreferrer">
+                        <FaReddit aria-hidden="true" />
+                        Reddit
                         <FaArrowUpRightFromSquare className="site-footer-external" aria-hidden="true" />
                     </a>
                     <a href="mailto:me@muojoba.com">
