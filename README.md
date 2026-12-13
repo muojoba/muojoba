@@ -10,6 +10,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
+<a href="https://github.com/muojoba/muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-muojoba-dark.svg"><img src="assets/project-muojoba-light.svg" width="49%" alt="muojoba"></picture></a>
+
 <a href="https://metawka.github.io/expressive-profile/?from=muojoba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>

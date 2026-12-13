@@ -1,29 +1,25 @@
 {
- "key": "e6cc116d",
+ "key": "e01e8dfb",
  "stars": 0,
- "contributions": 28,
- "repos": 7,
+ "contributions": 24,
+ "repos": 3,
  "followers": 0,
  "languages": [
   [
-   "TypeScript",
-   173840
+   "CSS",
+   7252
   ],
   [
-   "CSS",
-   8586
+   "TypeScript",
+   7235
   ],
   [
    "HTML",
-   1763
+   430
   ],
   [
    "JavaScript",
-   846
-  ],
-  [
-   "Python",
-   15
+   180
   ]
  ],
  "days": [
@@ -76,7 +72,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 0,
     "day": 8,
     "today": false
    },
@@ -103,7 +99,7 @@
   ],
   [
    {
-    "c": 6,
+    "c": 8,
     "day": 13,
     "today": true
    },
@@ -119,24 +115,25 @@
   "current": 1,
   "longest": 4
  },
- "pins": [],
- "all": [
+ "pins": [
   {
    "name": "muojoba",
    "url": "https://github.com/muojoba/muojoba",
-   "text": "",
+   "text": "Special Repo",
    "fork": false,
    "stars": 0,
    "language": "CSS",
    "topics": []
-  },
+  }
+ ],
+ "all": [
   {
-   "name": "muojoba.github.io",
-   "url": "https://github.com/muojoba/muojoba.github.io",
-   "text": "Site",
+   "name": "muojoba",
+   "url": "https://github.com/muojoba/muojoba",
+   "text": "Special Repo",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "CSS",
    "topics": []
   },
   {
@@ -155,33 +152,6 @@
    "fork": true,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "nolabels-zen-launch",
-   "url": "https://github.com/muojoba/nolabels-zen-launch",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "rust_file_script",
-   "url": "https://github.com/muojoba/rust_file_script",
-   "text": "gets from Downloads folder and moves files based on file type",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "Mustapha-Abba",
-   "url": "https://github.com/muojoba/Mustapha-Abba",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
    "topics": []
   }
  ]
