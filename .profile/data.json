@@ -1,8 +1,8 @@
 {
- "key": "a5294dc2",
- "stars": 0,
- "contributions": 25,
- "repos": 3,
+ "key": "b3fa82ea",
+ "stars": 1,
+ "contributions": 28,
+ "repos": 4,
  "followers": 1,
  "languages": [
   [
@@ -14,12 +14,12 @@
    7235
   ],
   [
-   "HTML",
-   430
+   "JavaScript",
+   2737
   ],
   [
-   "JavaScript",
-   180
+   "HTML",
+   2231
   ]
  ],
  "days": [
@@ -104,11 +104,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -116,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 4
  },
  "pins": [
@@ -125,7 +129,7 @@
    "url": "https://github.com/muojoba/muojoba",
    "text": "Special Repo",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "CSS",
    "topics": []
   }
@@ -136,7 +140,7 @@
    "url": "https://github.com/muojoba/muojoba",
    "text": "Special Repo",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "CSS",
    "topics": []
   },
@@ -145,7 +149,7 @@
    "url": "https://github.com/muojoba/dotfiles",
    "text": "personal setup",
    "fork": true,
-   "stars": 0,
+   "stars": 1,
    "language": "QML",
    "topics": []
   },
@@ -154,8 +158,17 @@
    "url": "https://github.com/muojoba/Web",
    "text": "NACOS-Nile Landing Page",
    "fork": true,
-   "stars": 0,
+   "stars": 1,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "creativecoding",
+   "url": "https://github.com/muojoba/creativecoding",
+   "text": "Creative Coding with javascript",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   }
  ]
