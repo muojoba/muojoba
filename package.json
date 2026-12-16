@@ -19,8 +19,8 @@
     "links": "vite --config vite.config.js src/pgs/lnks.muojoba.com --port 3001 --open",
     "404": "vite --config vite.config.js src/pgs/404.muojoba.com --port 3002 --open",
     "labs": "vite --config vite.config.js src/pgs/labs.muojoba.com --port 3003 --open",
-    "build": "vite build --config vite.config.js src/pgs --outDir ../../dist",
-    "start": "vite preview src/pgs --outDir ../../dist",
+    "build": "vite build --config vite.config.js src/pgs/muojoba.com --outDir ../../../dist",
+    "start": "vite preview --config vite.config.js --outDir dist",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
