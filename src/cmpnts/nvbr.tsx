@@ -8,19 +8,16 @@ export interface NavItem {
 
 export interface NvbrProps {
   items?: NavItem[];
-  /** href of the currently active item, highlights it */
   active?: string;
-  /** Replaces the default planet mark in the round logo button */
   logo?: ReactNode;
   logoHref?: string;
   cta?: NavItem;
 }
 
 const defaultItems: NavItem[] = [
-  { label: "Work", href: "#work" },
-  { label: "About", href: "#about" },
-  { label: "Playground", href: "#playground" },
-  { label: "Resource", href: "#resource" },
+  { label: "Portfolio", href: "https://me.muojoba.com" },
+  { label: "Links", href: "https://links.muojoba.com" },
+  { label: "Labs", href: "https://labs.muojoba.com" },
 ];
 
 export function Nvbr({

@@ -18,9 +18,13 @@
     "muojoba.com": "vite --config vite.config.js src/pgs/muojoba.com --port 3000 --open",
     "links": "vite --config vite.config.js src/pgs/lnks.muojoba.com --port 3001 --open",
     "404": "vite --config vite.config.js src/pgs/404.muojoba.com --port 3002 --open",
-    "labs": "vite --config vite.config.js src/pgs/labs.muojoba.com --port 3003 --open",
-    "build": "vite build --config vite.config.js src/pgs/muojoba.com --outDir ../../../dist",
-    "start": "vite preview --config vite.config.js --outDir dist",
+    "labs": "vite --config vite.config.js src/pgs/lbs.muojoba.com --port 3003 --open",
+    "build:me": "vite build --config vite.config.js src/pgs/muojoba.com --outDir ../../../dist/me --emptyOutDir",
+    "build:links": "vite build --config vite.config.js src/pgs/lnks.muojoba.com --outDir ../../../dist/links --emptyOutDir",
+    "build:404": "vite build --config vite.config.js src/pgs/404.muojoba.com --outDir ../../../dist/404 --emptyOutDir",
+    "build:labs": "vite build --config vite.config.js src/pgs/lbs.muojoba.com --outDir ../../../dist/labs --emptyOutDir",
+    "build": "npm run build:me && npm run build:links && npm run build:404 && npm run build:labs",
+    "start": "vite preview --config vite.config.js --outDir dist/me",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
