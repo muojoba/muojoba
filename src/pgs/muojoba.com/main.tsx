@@ -1,9 +1,10 @@
 import { createRoot } from "react-dom/client";
-import Nvbr from "../cmpnts/nvbr.js";
-import ChessModule from "../cmpnts/chss.js";
-import { Footer } from "../cmpnts/futr.js";
-import "../styl/_global.css";
-import "../styl/main.css";
+import Nvbr from "../../cmpnts/nvbr.js";
+import ChessModule from "../../cmpnts/chss.js";
+import { Footer } from "../../cmpnts/futr.js";
+import "../../styl/_global.css";
+import "./main.css";
+import { NotFound } from "../../cmpnts/404.js";
 
 function Main() {
   return (
@@ -21,6 +22,7 @@ const app = document.getElementById("app");
 
 if (!app) {
   throw new Error('Missing root element with id "app".');
+  <NotFound />
 }
 
 createRoot(app).render(<Main />);
