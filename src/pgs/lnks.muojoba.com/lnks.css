@@ -93,7 +93,8 @@ a {
 }
 
 .links > p {
-  margin: 4px 0 24px;
+  margin: 100px;
+  padding: 10px;
   color: var(--md-sys-color-on-surface-variant);
   font-size: clamp(1rem, 3vw, 1.25rem);
   line-height: 1.5;
