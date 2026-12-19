@@ -275,13 +275,7 @@ export default function Portfolio({ username }: PortfolioProps) {
       </section>
 
       <section className="portfolio-contact" aria-labelledby="contact-title">
-        <p className="portfolio-eyebrow">Have something in mind?</p>
-        <div className="portfolio-contact-row">
-          <h2 id="contact-title">Let’s make it <em>real.</em></h2>
-          <a className="portfolio-button" href="mailto:me@muojoba.com">
-            Get in touch <span aria-hidden="true">↗</span>
-          </a>
-        </div>
+        <p className="portfolio-eyebrow">That's All<em>FOLKS!</em></p>
       </section>
     </main>
   );
