@@ -15,7 +15,7 @@ export interface NvbrProps {
 }
 
 const defaultItems: NavItem[] = [
-  { label: "Portfolio", href: "https://me.muojoba.com" },
+  { label: "Home", href: "https://www.muojoba.com" },
   { label: "Links", href: "https://links.muojoba.com" },
   { label: "Labs", href: "https://labs.muojoba.com" },
 ];
