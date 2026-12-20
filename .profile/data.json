@@ -1,65 +1,28 @@
 {
- "key": "a7e5245f",
+ "key": "2460fdfd",
  "stars": 1,
- "contributions": 34,
+ "contributions": 36,
  "repos": 4,
  "followers": 1,
  "languages": [
   [
-   "CSS",
-   12592
+   "TypeScript",
+   22042
   ],
   [
-   "TypeScript",
-   12222
+   "CSS",
+   21804
   ],
   [
    "HTML",
-   3247
+   3432
   ],
   [
    "JavaScript",
-   2737
+   2940
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -129,15 +92,28 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 19,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 3,
-  "longest": 4
+  "current": 5,
+  "longest": 5
  },
  "pins": [
   {
@@ -146,7 +122,7 @@
    "text": "Special Repo",
    "fork": false,
    "stars": 1,
-   "language": "CSS",
+   "language": "TypeScript",
    "topics": []
   }
  ],
@@ -157,7 +133,7 @@
    "text": "Special Repo",
    "fork": false,
    "stars": 1,
-   "language": "CSS",
+   "language": "TypeScript",
    "topics": []
   },
   {
