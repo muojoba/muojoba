@@ -1,6 +1,6 @@
 {
- "key": "2460fdfd",
- "stars": 1,
+ "key": "87c147c2",
+ "stars": 2,
  "contributions": 36,
  "repos": 4,
  "followers": 1,
@@ -101,9 +101,13 @@
    {
     "c": 1,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -127,6 +131,15 @@
   }
  ],
  "all": [
+  {
+   "name": "creativecoding",
+   "url": "https://github.com/muojoba/creativecoding",
+   "text": "Creative Coding with javascript",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
   {
    "name": "muojoba",
    "url": "https://github.com/muojoba/muojoba",
@@ -152,15 +165,6 @@
    "fork": true,
    "stars": 1,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "creativecoding",
-   "url": "https://github.com/muojoba/creativecoding",
-   "text": "Creative Coding with javascript",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   }
  ]
