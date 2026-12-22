@@ -1,25 +1,25 @@
 {
- "key": "87c147c2",
+ "key": "d75cd17a",
  "stars": 2,
- "contributions": 36,
+ "contributions": 39,
  "repos": 4,
  "followers": 1,
  "languages": [
   [
-   "TypeScript",
-   22042
+   "CSS",
+   29279
   ],
   [
-   "CSS",
-   21804
+   "TypeScript",
+   23655
   ],
   [
    "HTML",
-   3432
+   14843
   ],
   [
    "JavaScript",
-   2940
+   2185
   ]
  ],
  "days": [
@@ -106,9 +106,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -116,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 1,
   "longest": 5
  },
  "pins": [
@@ -137,7 +141,7 @@
    "text": "Creative Coding with javascript",
    "fork": false,
    "stars": 1,
-   "language": "JavaScript",
+   "language": "HTML",
    "topics": []
   },
   {
