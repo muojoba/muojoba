@@ -1,8 +1,8 @@
 {
- "key": "59e70f04",
+ "key": "3ff0eb5d",
  "stars": 2,
- "contributions": 51,
- "repos": 5,
+ "contributions": 55,
+ "repos": 6,
  "followers": 1,
  "languages": [
   [
@@ -120,9 +120,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -195,6 +199,15 @@
    "fork": true,
    "stars": 1,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Minim",
+   "url": "https://github.com/muojoba/Minim",
+   "text": "My sway dotfiles",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
    "topics": []
   },
   {
